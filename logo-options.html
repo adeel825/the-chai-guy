@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chai Guy – Logo Options</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #F5EFE0;
+      --brown: #6B2D0E;
+      --espresso: #1A0A02;
+      --gold: #C4822A;
+      --rust: #8B3A1A;
+      --ivory: #FAF6EE;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--cream);
+      color: var(--espresso);
+      font-family: 'Lato', sans-serif;
+      padding: 80px 40px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    header p {
+      font-size: 11px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 4vw, 48px);
+      font-weight: 900;
+      color: var(--brown);
+      margin-bottom: 16px;
+    }
+
+    header .subtitle {
+      font-size: 15px;
+      color: var(--rust);
+      font-weight: 300;
+      max-width: 500px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .original-label {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .original-label span {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--ivory);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+    }
+
+    /* Grid layout */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      max-width: 1100px;
+      margin: 0 auto 64px;
+    }
+
+    .logo-grid-bottom {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      max-width: 740px;
+      margin: 0 auto 64px;
+    }
+
+    .logo-card {
+      background: var(--ivory);
+      border: 1px solid rgba(107, 45, 14, 0.12);
+      padding: 48px 32px 36px;
+      text-align: center;
+      position: relative;
+    }
+
+    .logo-card--dark {
+      background: var(--espresso);
+    }
+
+    .logo-card--tan {
+      background: #E8D9BF;
+    }
+
+    .logo-card .badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--brown);
+      color: var(--cream);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+    }
+
+    .logo-card--dark .badge {
+      background: var(--gold);
+      color: var(--espresso);
+    }
+
+    .logo-svg-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 24px;
+      min-height: 180px;
+    }
+
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 8px;
+    }
+
+    .logo-card--dark .logo-name { color: var(--gold); }
+
+    .logo-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--rust);
+      font-weight: 300;
+    }
+
+    .logo-card--dark .logo-desc { color: rgba(245, 239, 224, 0.6); }
+
+    .original-showcase {
+      max-width: 380px;
+      margin: 0 auto 80px;
+      text-align: center;
+    }
+
+    .original-showcase .logo-card {
+      background: var(--ivory);
+    }
+
+    .divider-section {
+      text-align: center;
+      margin: 48px 0;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      max-width: 400px;
+      margin: 32px auto 64px;
+    }
+
+    .divider-section::before, .divider-section::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(107, 45, 14, 0.2);
+    }
+
+    .divider-section span {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .back-link {
+      display: inline-block;
+      text-align: center;
+      color: var(--brown);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 2px solid var(--brown);
+      padding: 14px 36px;
+      transition: all 0.25s;
+      margin: 0 auto;
+      display: block;
+      max-width: 200px;
+    }
+
+    .back-link:hover { background: var(--brown); color: var(--cream); }
+
+    @media (max-width: 800px) {
+      .logo-grid { grid-template-columns: 1fr 1fr; }
+      .logo-grid-bottom { grid-template-columns: 1fr; max-width: 380px; }
+    }
+
+    @media (max-width: 500px) {
+      .logo-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto 48px; }
+      body { padding: 48px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p>The Chai Guy</p>
+    <h1>Logo Options</h1>
+    <div class="subtitle">Your original logo alongside 5 alternative concepts, all in the same warm, hand-crafted aesthetic. Pick a direction and we'll go from there.</div>
+  </header>
+
+  <!-- Original -->
+  <div class="original-label"><span>Your Current Logo</span></div>
+  <div class="original-showcase">
+    <div class="logo-card">
+      <div class="logo-svg-wrap">
+        <svg width="190" height="190" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="96" fill="#F5EFE0" stroke="#6B2D0E" stroke-width="4"/>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="#6B2D0E" stroke-width="1.8"/>
+          <defs><path id="oa" d="M 18,100 A 82,82 0 0,1 182,100"/></defs>
+          <text fill="#6B2D0E" font-family="Georgia,serif" font-size="17" font-weight="bold" letter-spacing="2">
+            <textPath href="#oa" startOffset="7%">THE  CHAI  GUY</textPath>
+          </text>
+          <ellipse cx="100" cy="94" rx="29" ry="27" fill="none" stroke="#6B2D0E" stroke-width="2.5"/>
+          <ellipse cx="74" cy="84" rx="7.5" ry="6" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <ellipse cx="126" cy="84" rx="7.5" ry="6" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <path d="M 77,77 Q 100,63 123,77" fill="none" stroke="#6B2D0E" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="77" y1="77" x2="123" y2="77" stroke="#6B2D0E" stroke-width="2.5"/>
+          <circle cx="91" cy="90" r="3.8" fill="#6B2D0E"/>
+          <circle cx="109" cy="90" r="3.8" fill="#6B2D0E"/>
+          <circle cx="92.5" cy="88.5" r="1.2" fill="#F5EFE0"/>
+          <circle cx="110.5" cy="88.5" r="1.2" fill="#F5EFE0"/>
+          <ellipse cx="100" cy="104" rx="14" ry="10.5" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <circle cx="95.5" cy="102.5" r="2.5" fill="#6B2D0E"/>
+          <circle cx="104.5" cy="102.5" r="2.5" fill="#6B2D0E"/>
+          <path d="M 93,108 Q 100,113 107,108" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 79,122 Q 79,136 100,136 Q 121,136 121,122" fill="none" stroke="#6B2D0E" stroke-width="2.5"/>
+          <line x1="79" y1="122" x2="75" y2="112" stroke="#6B2D0E" stroke-width="2.2"/>
+          <line x1="121" y1="122" x2="125" y2="112" stroke="#6B2D0E" stroke-width="2.2"/>
+          <path d="M 84,111 L 100,118 L 116,111" fill="none" stroke="#6B2D0E" stroke-width="2" stroke-linecap="round"/>
+          <rect x="57" y="113" width="19" height="17" rx="3" fill="none" stroke="#6B2D0E" stroke-width="2"/>
+          <path d="M 76,118 Q 83,118 83,121.5 Q 83,125 76,125" fill="none" stroke="#6B2D0E" stroke-width="1.8"/>
+          <path d="M 62,111 Q 64.5,106 62,101" fill="none" stroke="#6B2D0E" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M 69,110 Q 71.5,105 69,100" fill="none" stroke="#6B2D0E" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="logo-name">Circular Badge (Original)</div>
+      <div class="logo-desc">The hand-crafted stamp feel with cow mascot. Warm, personal, and instantly recognisable.</div>
+    </div>
+  </div>
+
+  <div class="divider-section"><span>5 New Concepts</span></div>
+
+  <!-- Top row of 3 -->
+  <div class="logo-grid">
+
+    <!-- Option 1: Hexagon badge -->
+    <div class="logo-card logo-card--tan">
+      <div class="badge">Option 1</div>
+      <div class="logo-svg-wrap">
+        <svg width="170" height="180" viewBox="0 0 170 180" xmlns="http://www.w3.org/2000/svg">
+          <!-- Hexagon -->
+          <polygon points="85,8 158,47 158,133 85,172 12,133 12,47"
+            fill="#F5EFE0" stroke="#6B2D0E" stroke-width="3.5"/>
+          <polygon points="85,18 150,54 150,126 85,162 20,126 20,54"
+            fill="none" stroke="#6B2D0E" stroke-width="1.5"/>
+
+          <!-- Top text arch (straight lines since it's hex) -->
+          <text x="85" y="40" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="12" font-weight="bold" letter-spacing="4">
+            THE CHAI GUY
+          </text>
+
+          <!-- Divider lines under text -->
+          <line x1="32" y1="46" x2="138" y2="46" stroke="#6B2D0E" stroke-width="1" opacity="0.5"/>
+
+          <!-- Chai kettle (degh) -->
+          <!-- Body -->
+          <ellipse cx="85" cy="95" rx="30" ry="28" fill="none" stroke="#6B2D0E" stroke-width="2.5"/>
+          <!-- Spout -->
+          <path d="M 55,90 Q 42,84 40,90 Q 38,96 50,98" fill="none" stroke="#6B2D0E" stroke-width="2.2" stroke-linecap="round"/>
+          <!-- Handle -->
+          <path d="M 115,88 Q 130,88 130,95 Q 130,102 115,102" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <!-- Lid -->
+          <ellipse cx="85" cy="67" rx="22" ry="6" fill="none" stroke="#6B2D0E" stroke-width="2"/>
+          <!-- Lid knob -->
+          <rect x="80" y="58" width="10" height="9" rx="3" fill="none" stroke="#6B2D0E" stroke-width="2"/>
+          <!-- Steam -->
+          <path d="M 78,55 Q 80,48 78,41" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 85,54 Q 87,47 85,40" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 92,55 Q 94,48 92,41" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Decorative dots on kettle -->
+          <circle cx="75" cy="90" r="2.5" fill="#6B2D0E"/>
+          <circle cx="85" cy="93" r="2.5" fill="#6B2D0E"/>
+          <circle cx="95" cy="90" r="2.5" fill="#6B2D0E"/>
+
+          <!-- Bottom line -->
+          <line x1="32" y1="134" x2="138" y2="134" stroke="#6B2D0E" stroke-width="1" opacity="0.5"/>
+          <!-- Bottom text -->
+          <text x="85" y="152" text-anchor="middle"
+            fill="#C4822A" font-family="Georgia,serif" font-size="10" font-style="italic" letter-spacing="1">
+            Authentic Pakistani Chai
+          </text>
+        </svg>
+      </div>
+      <div class="logo-name">Hexagon + Kettle</div>
+      <div class="logo-desc">Same stamp energy in a hexagon — with a traditional chai kettle (degh) replacing the cow. Bold, modern, and still artisanal.</div>
+    </div>
+
+    <!-- Option 2: Minimal stacked wordmark -->
+    <div class="logo-card">
+      <div class="badge">Option 2</div>
+      <div class="logo-svg-wrap">
+        <svg width="200" height="160" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+          <!-- Small cup icon -->
+          <rect x="104" y="14" width="32" height="28" rx="4" fill="none" stroke="#6B2D0E" stroke-width="2.5"/>
+          <path d="M 136,22 Q 145,22 145,28 Q 145,34 136,34" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <!-- Steam -->
+          <path d="M 112,12 Q 114,6 112,0" fill="none" stroke="#C4822A" stroke-width="2" stroke-linecap="round"/>
+          <path d="M 120,11 Q 122,5 120,-1" fill="none" stroke="#C4822A" stroke-width="2" stroke-linecap="round"/>
+          <path d="M 128,12 Q 130,6 128,0" fill="none" stroke="#C4822A" stroke-width="2" stroke-linecap="round"/>
+          <!-- Divider line -->
+          <line x1="20" y1="50" x2="220" y2="50" stroke="#6B2D0E" stroke-width="1.5"/>
+          <!-- Small diamond -->
+          <rect x="116" y="46" width="8" height="8" fill="#C4822A" transform="rotate(45 120 50)"/>
+
+          <!-- THE - small caps -->
+          <text x="120" y="78" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="14">
+            THE
+          </text>
+
+          <!-- CHAI GUY - large display -->
+          <text x="120" y="126" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="46" font-weight="900" letter-spacing="-1">
+            CHAI
+          </text>
+
+          <!-- GUY small -->
+          <text x="120" y="155" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="14" font-weight="bold" letter-spacing="14">
+            GUY
+          </text>
+
+          <!-- Bottom divider -->
+          <line x1="20" y1="162" x2="220" y2="162" stroke="#6B2D0E" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="logo-name">Minimal Stacked Wordmark</div>
+      <div class="logo-desc">Clean and confident. Big bold "CHAI" dominates, with "THE" and "GUY" flanking it. Works beautifully small or large, on packaging or signage.</div>
+    </div>
+
+    <!-- Option 3: Vintage label / spice tin -->
+    <div class="logo-card logo-card--dark">
+      <div class="badge">Option 3</div>
+      <div class="logo-svg-wrap">
+        <svg width="180" height="175" viewBox="0 0 200 190" xmlns="http://www.w3.org/2000/svg">
+          <!-- Outer rectangle with rounded corners -->
+          <rect x="4" y="4" width="192" height="182" rx="12" fill="#1A0A02" stroke="#C4822A" stroke-width="2.5"/>
+          <rect x="11" y="11" width="178" height="168" rx="8" fill="none" stroke="#C4822A" stroke-width="1" opacity="0.5"/>
+
+          <!-- Corner ornaments -->
+          <text x="16" y="30" fill="#C4822A" font-size="14" opacity="0.6">✦</text>
+          <text x="172" y="30" fill="#C4822A" font-size="14" opacity="0.6">✦</text>
+          <text x="16" y="175" fill="#C4822A" font-size="14" opacity="0.6">✦</text>
+          <text x="172" y="175" fill="#C4822A" font-size="14" opacity="0.6">✦</text>
+
+          <!-- "SINCE" band at top -->
+          <rect x="60" y="16" width="80" height="18" rx="3" fill="#C4822A"/>
+          <text x="100" y="28.5" text-anchor="middle"
+            fill="#1A0A02" font-family="Georgia,serif" font-size="9" font-weight="bold" letter-spacing="3">
+            SINCE 2024
+          </text>
+
+          <!-- Main title -->
+          <text x="100" y="65" text-anchor="middle"
+            fill="#F5EFE0" font-family="Georgia,serif" font-size="13" font-weight="bold" letter-spacing="5">
+            THE
+          </text>
+          <text x="100" y="98" text-anchor="middle"
+            fill="#C4822A" font-family="Georgia,serif" font-size="38" font-weight="900" letter-spacing="-1">
+            CHAI
+          </text>
+          <text x="100" y="124" text-anchor="middle"
+            fill="#F5EFE0" font-family="Georgia,serif" font-size="36" font-weight="900" letter-spacing="2">
+            GUY
+          </text>
+
+          <!-- Divider with spice motif -->
+          <line x1="22" y1="133" x2="84" y2="133" stroke="#C4822A" stroke-width="1" opacity="0.6"/>
+          <text x="100" y="137" text-anchor="middle" fill="#C4822A" font-size="8">✦</text>
+          <line x1="116" y1="133" x2="178" y2="133" stroke="#C4822A" stroke-width="1" opacity="0.6"/>
+
+          <!-- Tagline -->
+          <text x="100" y="154" text-anchor="middle"
+            fill="#C4822A" font-family="Georgia,serif" font-size="10" font-style="italic" letter-spacing="1.5">
+            Authentic Pakistani Chai
+          </text>
+
+          <!-- Location text -->
+          <text x="100" y="172" text-anchor="middle"
+            fill="rgba(245,239,224,0.4)" font-family="Georgia,serif" font-size="8" letter-spacing="3">
+            KARACHI · PAKISTAN
+          </text>
+        </svg>
+      </div>
+      <div class="logo-name">Vintage Spice Tin Label</div>
+      <div class="logo-desc">Dark, rich, and full of character. Looks like it belongs on an heirloom tin of imported chai. Sophisticated with old-world charm.</div>
+    </div>
+  </div>
+
+  <!-- Bottom row of 2 -->
+  <div class="logo-grid-bottom">
+
+    <!-- Option 4: Oval badge with botanical border -->
+    <div class="logo-card">
+      <div class="badge">Option 4</div>
+      <div class="logo-svg-wrap">
+        <svg width="200" height="170" viewBox="0 0 220 185" xmlns="http://www.w3.org/2000/svg">
+          <!-- Outer oval -->
+          <ellipse cx="110" cy="92" rx="105" ry="86" fill="#F5EFE0" stroke="#6B2D0E" stroke-width="3"/>
+          <ellipse cx="110" cy="92" rx="97" ry="78" fill="none" stroke="#6B2D0E" stroke-width="1.2"/>
+
+          <!-- Curved top text -->
+          <defs>
+            <path id="oval-arc" d="M 20,92 A 90,78 0 0,1 200,92"/>
+          </defs>
+          <text fill="#6B2D0E" font-family="Georgia,serif" font-size="15" font-weight="bold" letter-spacing="2">
+            <textPath href="#oval-arc" startOffset="9%">THE  CHAI  GUY</textPath>
+          </text>
+
+          <!-- Botanical sprigs left & right -->
+          <!-- Left sprig -->
+          <path d="M 28,92 Q 35,80 30,68" fill="none" stroke="#6B2D0E" stroke-width="1.5" stroke-linecap="round"/>
+          <ellipse cx="34" cy="82" rx="6" ry="3.5" fill="none" stroke="#6B2D0E" stroke-width="1.2" transform="rotate(-30 34 82)"/>
+          <ellipse cx="31" cy="73" rx="5" ry="3" fill="none" stroke="#6B2D0E" stroke-width="1.2" transform="rotate(-50 31 73)"/>
+          <!-- Right sprig -->
+          <path d="M 192,92 Q 185,80 190,68" fill="none" stroke="#6B2D0E" stroke-width="1.5" stroke-linecap="round"/>
+          <ellipse cx="186" cy="82" rx="6" ry="3.5" fill="none" stroke="#6B2D0E" stroke-width="1.2" transform="rotate(30 186 82)"/>
+          <ellipse cx="189" cy="73" rx="5" ry="3" fill="none" stroke="#6B2D0E" stroke-width="1.2" transform="rotate(50 189 73)"/>
+
+          <!-- Center: steaming cup in a circle -->
+          <circle cx="110" cy="105" r="36" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-dasharray="3,4"/>
+          <!-- Cup -->
+          <rect x="94" y="96" width="32" height="26" rx="5" fill="none" stroke="#6B2D0E" stroke-width="2.5"/>
+          <path d="M 126,103 Q 135,103 135,109 Q 135,115 126,115" fill="none" stroke="#6B2D0E" stroke-width="2.2"/>
+          <!-- Saucer -->
+          <ellipse cx="110" cy="123" rx="22" ry="5" fill="none" stroke="#6B2D0E" stroke-width="2"/>
+          <!-- Steam -->
+          <path d="M 102,94 Q 104,88 102,82" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 110,93 Q 112,87 110,81" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 118,94 Q 120,88 118,82" fill="none" stroke="#6B2D0E" stroke-width="1.8" stroke-linecap="round"/>
+
+          <!-- Bottom curved text -->
+          <defs>
+            <path id="oval-arc-bot" d="M 25,92 A 85,74 0 0,0 195,92"/>
+          </defs>
+          <text fill="#C4822A" font-family="Georgia,serif" font-size="10" font-style="italic" letter-spacing="1">
+            <textPath href="#oval-arc-bot" startOffset="16%">Brewed with Love</textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="logo-name">Oval Badge + Botanical</div>
+      <div class="logo-desc">Oval badge with delicate botanical sprigs and a centred steaming cup. Softer and more premium — great for packaging and stationery.</div>
+    </div>
+
+    <!-- Option 5: Mountain + Script -->
+    <div class="logo-card logo-card--tan">
+      <div class="badge">Option 5</div>
+      <div class="logo-svg-wrap">
+        <svg width="210" height="170" viewBox="0 0 240 185" xmlns="http://www.w3.org/2000/svg">
+          <!-- "The" in italic script -->
+          <text x="120" y="32" text-anchor="middle"
+            fill="#C4822A" font-family="Georgia,serif" font-size="18" font-style="italic" letter-spacing="2">
+            The
+          </text>
+
+          <!-- CHAI GUY large display serif -->
+          <text x="120" y="78" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="50" font-weight="900" letter-spacing="-1">
+            CHAI
+          </text>
+          <text x="120" y="112" text-anchor="middle"
+            fill="#6B2D0E" font-family="Georgia,serif" font-size="32" font-weight="700" letter-spacing="8">
+            GUY
+          </text>
+
+          <!-- Gold rule -->
+          <line x1="20" y1="120" x2="220" y2="120" stroke="#C4822A" stroke-width="1.5"/>
+
+          <!-- Mountain silhouette (Karakoram inspired) -->
+          <path d="M 20,160
+            L 30,145 L 42,152 L 54,130 L 66,143 L 78,118 L 88,133 L 96,122 L 104,135
+            L 112,108 L 120,130 L 128,112 L 136,124 L 144,118 L 154,133 L 162,120
+            L 170,137 L 180,128 L 188,142 L 200,145 L 210,155 L 220,160 Z"
+            fill="#6B2D0E" opacity="0.12"/>
+
+          <!-- Main peaks outline (stronger) -->
+          <path d="M 78,118 L 88,133 L 96,122 L 104,135 L 112,108 L 120,130 L 128,112 L 136,124 L 144,118"
+            fill="none" stroke="#6B2D0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Steaming cup over mountains -->
+          <rect x="106" y="138" width="28" height="22" rx="3.5" fill="#F5EFE0" stroke="#6B2D0E" stroke-width="2.2"/>
+          <path d="M 134,143 Q 141,143 141,149 Q 141,155 134,155" fill="none" stroke="#6B2D0E" stroke-width="2"/>
+          <ellipse cx="120" cy="162" rx="18" ry="4.5" fill="none" stroke="#6B2D0E" stroke-width="1.8"/>
+          <!-- Tiny steam above cup -->
+          <path d="M 113,137 Q 115,132 113,127" fill="none" stroke="#C4822A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 120,136 Q 122,131 120,126" fill="none" stroke="#C4822A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 127,137 Q 129,132 127,127" fill="none" stroke="#C4822A" stroke-width="1.5" stroke-linecap="round"/>
+
+          <!-- Location text -->
+          <text x="120" y="182" text-anchor="middle"
+            fill="#8B3A1A" font-family="Georgia,serif" font-size="8" letter-spacing="4" font-weight="700">
+            KARACHI · PAKISTAN
+          </text>
+        </svg>
+      </div>
+      <div class="logo-name">Mountain + Script</div>
+      <div class="logo-desc">A typographic logo with Pakistani mountain silhouette and steaming cup. Roots it proudly in place — beautiful for storytelling brands.</div>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center; margin-top: 16px;">
+    <p style="font-size:13px; color:var(--rust); font-weight:300; margin-bottom:24px; max-width:400px; margin-left:auto; margin-right:auto; line-height:1.7;">
+      Once you've picked a direction, let me know and I'll refine it before we push everything live.
+    </p>
+    <a href="index.html" class="back-link">← Back to Site</a>
+  </div>
+
+</body>
+</html>
